@@ -476,6 +476,7 @@ SE(N) = H(N) - Stability(N)
 ```
 ICO/
 ├── README.md
+├── README_EN.md              # 英语版完整概述
 ├── .gitignore
 ├── push.ps1                  # 一键推送脚本
 ├── roadmap.md
