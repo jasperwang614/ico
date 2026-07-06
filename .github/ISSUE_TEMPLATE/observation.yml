@@ -1,0 +1,76 @@
+﻿---
+name: 田野观察记录
+description: 提交民俗/文化现象的原始观察（扶乩、出马仙、民间仪式、地方信仰、符号传播等）
+title: "[观察] "
+labels: ["observation", "field-work"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 📘 感谢你的观察记录。请尽量保持**原始描述优先**，把分析和解释分开。
+        > 不确定是哪种节点类型？没关系，留空即可。
+
+  - type: input
+    id: subject
+    attributes:
+      label: 观察对象
+      description: 简要描述你观察到什么
+      placeholder: 例如：潮汕地区妈祖诞辰巡游仪式
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: 地点
+      placeholder: 省/市/村，或线上社区
+
+  - type: input
+    id: time
+    attributes:
+      label: 时间
+      placeholder: 2026-01-15 或 "每年农历三月廿三"
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 文化/社会背景
+      description: 简单说明这是什么活动、谁参与、持续多久
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 观察到的行为
+      description: 请尽量客观描述——谁做了什么、说了什么，不要加分析
+    validations:
+      required: true
+
+  - type: textarea
+    id: claims
+    attributes:
+      label: 参与者/当地人/文献中的声称
+      description: 参与者自己怎么解释这个现象？不要去判断真假，记录就行
+
+  - type: textarea
+    id: raw_data
+    attributes:
+      label: 原始资料
+      description: 链接、图片、（视频）链接、录音描述、文献引用
+
+  - type: textarea
+    id: node_mapping
+    attributes:
+      label: 节点映射（选填）
+      description: 你觉得这个现象可能对应哪种ICO节点或机制？
+      placeholder: |
+        涉及节点：（如 妈祖、地方神、祖先崇拜……）
+        节点类型：（自然/文化/虚构/混合）
+        相关机制：（仪式维护？情绪强化反馈？……）
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 分析性笔记（选填）
+      description: 可以在这分析，但请和上面的"观察"分开

@@ -1,0 +1,50 @@
+﻿---
+name: 假说提案
+description: 提出新的理论假说或对现有假说的证据补充/反驳
+title: "[假说] "
+labels: ["hypothesis"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 💡 假说不等于结论。请标明置信度（🟢🟡🔵🔴）。欢迎反例。
+
+  - type: textarea
+    id: statement
+    attributes:
+      label: 假说陈述
+      description: 用一句话说清楚你的假说
+    validations:
+      required: true
+
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: 置信度
+      options:
+        - "🔴 高度不确定（纯猜测）"
+        - "🔵 理论假说"
+        - "🟡 合理推测（有间接证据）"
+        - "🟢 已有证据支持"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: 理由/证据
+      description: 为什么这么想？有什么现象支撑？
+
+  - type: textarea
+    id: falsification
+    attributes:
+      label: 什么证据能推翻它？
+      description: 如果观察到什么现象，这个假说就不成立了？
+    validations:
+      required: true
+
+  - type: textarea
+    id: related
+    attributes:
+      label: 关联的 ICO 节点/机制
+      description: 这个假说涉及哪些现有概念？信息节点？结构熵？仪式协议？
