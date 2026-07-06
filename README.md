@@ -478,11 +478,17 @@ ICO/
 ├── README.md
 ├── .gitignore
 ├── push.ps1                  # 一键推送脚本
+├── roadmap.md
 ├── theory/
-│   ├── 00_core.md
-│   ├── 01_nodes.md
-│   ├── 02_entropy.md
-│   └── 03_dynamics.md
+│   ├── 00_foundations.md     # 思想谱系与学术继承
+│   ├── 00_core.md            # 核心概念与自主层级主张
+│   ├── 01_nodes.md           # 节点定义与分类
+│   ├── 02_entropy.md         # 信息熵模型（含案例对比）
+│   ├── 03_dynamics.md        # 节点动力学
+│   └── 04_social_systems.md  # 社会系统统一模型
+├── case_studies/
+│   ├── guan_yu.md            # 关羽：混合节点完整分析
+│   └── mandala.md            # 曼陀罗：认知强制型节点
 ├── observations/
 │   ├── template.md
 │   └── example_001.md
@@ -490,7 +496,6 @@ ICO/
 │   └── index.md
 ├── rejected/
 │   └── log.md
-├── media/
-│   └── field_notes.md
-└── roadmap.md
+└── media/
+    └── field_notes.md
 ```
