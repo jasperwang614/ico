@@ -1,0 +1,28 @@
+﻿# ICO - Information-Centric Ontology
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.log
+~$*
+
+# 媒体文件（大文件建议用 Git LFS）
+media/*.mp4
+media/*.mov
+media/*.wav
+media/*.mp3
+media/*.jpg
+media/*.png
+
+# 但保留说明文件
+!media/*.md
